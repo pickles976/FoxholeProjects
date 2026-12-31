@@ -32,6 +32,10 @@ https://scroop.misfitmaid.com/
 Calculator for figuring out raw materials required for a given set of items    
 https://foxholelogi.com/
 
+#### GameWikiHub Soldier Supplies dispatch sheet
+Calculate shirt orders and loaded truck trips after accounting for crates and materials on hand. Includes a printable checklist.
+https://foxhole.gamewikihub.com/logistics/scrap-to-frontline/#delivery
+
 #### Foxhole Efficiency:  
 Calculate resource requirements for facilities.  
 https://www.foxhole-efficiency.com/  
